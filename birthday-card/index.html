@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<title>🎂 Happy Birthday 王聪聪</title>
+<link rel="stylesheet" href="css/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Noto+Serif+SC:wght@300;400;700&display=swap" rel="stylesheet">
+<script type="importmap">
+{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js"}}
+</script>
+</head>
+<body>
+
+<!-- Countdown overlay (canvas injected by JS) -->
+<div id="countdown-overlay"></div>
+
+<!-- 3D cake container -->
+<div id="cake-container"></div>
+
+<!-- Cake UI -->
+<div id="cake-ui">
+  <div class="top-bar">
+    <span class="title">🎂 王聪聪 · 生日快乐</span>
+    <span class="hint" id="hint">🖱 移动鼠标旋转蛋糕  |  按B吹蜡烛</span>
+  </div>
+  <div class="bottom-bar">
+    <span>🖱 移动旋转</span>
+    <span>🖱 按住缩放</span>
+    <span>⇧Shift 撒碎钻</span>
+    <span>B键 吹蜡烛</span>
+  </div>
+</div>
+
+<!-- Fireworks canvas (shown after blow) -->
+<canvas id="fw-canvas-bg"></canvas>
+<canvas id="fw-canvas-text"></canvas>
+
+<!-- Birthday message -->
+<div id="birthday-msg" class="hidden">
+  <h1>💕 生日快乐 聪聪 💕</h1>
+  <p>从 2023.3.3 在一起</p>
+  <p>每一天都很甜</p>
+  <p class="from">— 爱你的旭东</p>
+  <button id="restart-btn">🔄 再看一次</button>
+</div>
+
+<button id="music-btn">🎵</button>
+<audio id="bg-music" src="assets/music/special.mp3" loop preload="auto"></audio>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

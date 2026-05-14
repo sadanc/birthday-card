@@ -1,0 +1,32 @@
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:100%;height:100%;overflow:hidden;background:#050510;color:#e8d0e0;font-family:'Noto Serif SC',serif;-webkit-tap-highlight-color:transparent;user-select:none;-webkit-user-select:none}
+
+#cake-container{position:fixed;inset:0;z-index:1;display:none}
+#cake-container canvas{display:block}
+#cake-ui{position:fixed;inset:0;z-index:5;pointer-events:none;display:none}
+#cake-ui>*{pointer-events:auto}
+#cake-ui .top-bar{position:absolute;top:16px;left:16px;right:16px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+#cake-ui .title{font-family:'Dancing Script',cursive;font-size:clamp(1rem,2vw,1.4rem);color:#ffb3c6;text-shadow:0 0 20px rgba(255,179,198,.4)}
+#cake-ui .hint{font-size:.75rem;color:rgba(200,180,220,.7);background:rgba(5,5,16,.5);backdrop-filter:blur(6px);border:1px solid rgba(255,179,198,.15);border-radius:20px;padding:5px 14px}
+#cake-ui .bottom-bar{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+#cake-ui .bottom-bar span{background:rgba(5,5,16,.45);backdrop-filter:blur(6px);border:1px solid rgba(136,153,238,.12);border-radius:16px;padding:4px 10px;font-size:.68rem;color:rgba(200,210,240,.6);white-space:nowrap}
+
+#countdown-overlay{position:fixed;inset:0;z-index:20}
+
+#fw-canvas-bg,#fw-canvas-text{position:fixed;inset:0;z-index:8;display:none}
+
+#birthday-msg{position:fixed;bottom:30px;left:50%;transform:translateX(-50%);z-index:15;text-align:center;background:rgba(5,5,16,.7);backdrop-filter:blur(10px);border:1px solid rgba(255,179,198,.15);border-radius:18px;padding:16px 24px;opacity:0;transition:opacity .8s;max-width:90%}
+#birthday-msg.hidden{display:none}
+#birthday-msg h1{font-family:'Dancing Script',cursive;font-size:clamp(1.1rem,3vw,1.5rem);color:#ffb3c6;margin-bottom:4px;text-shadow:0 0 15px rgba(255,179,198,.3)}
+#birthday-msg p{font-size:.78rem;color:#d0c8e0;line-height:1.6}
+#birthday-msg .from{font-family:'Dancing Script',cursive;font-size:.9rem;color:rgba(200,180,220,.5);margin-top:4px}
+#birthday-msg button{margin-top:8px;padding:6px 16px;border-radius:16px;border:1px solid rgba(255,179,198,.2);background:transparent;color:#ffb3c6;font-family:'Noto Serif SC',serif;font-size:.7rem;cursor:pointer;transition:all .3s}
+#birthday-msg button:hover{background:rgba(255,179,198,.08)}
+
+#music-btn{position:fixed;top:60px;right:16px;z-index:15;width:38px;height:38px;border-radius:50%;border:1px solid rgba(136,153,238,.2);background:rgba(5,5,16,.5);font-size:1rem;cursor:pointer;transition:all .3s;backdrop-filter:blur(6px)}
+#music-btn:hover{border-color:#ffb3c6}
+
+@media(max-width:600px){
+  #cake-ui .bottom-bar span{font-size:.62rem;padding:3px 8px}
+  #birthday-msg{padding:24px 20px;width:88%}
+}
